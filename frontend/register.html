@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Become a Donor | Red Thread – Intelligent Blood Donation Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        <span>Red Thread</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="find-blood.html">Find Blood</a>
+        <a href="register.html" class="active">Become Donor</a>
+        <a href="about.html">About</a>
+        <a href="donor.html">My Donor Page</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="register-page">
+    <div class="container">
+      <h1 class="section-title">Register as a Donor</h1>
+      <p style="color: var(--gray-600);">Your phone number stays private until you accept a request.</p>
+
+      <form class="register-form" id="registerForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="age">Age *</label>
+            <input type="number" id="age" min="18" max="65" placeholder="18-65" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender">
+            <option value="unspecified">Prefer not to say</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bloodGroup">Blood Group *</label>
+            <select id="bloodGroup" required>
+              <option value="">Select</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+              <option value="O+">O+</option>
+              <option value="O-">O-</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="location">City *</label>
+            <div class="location-row">
+              <input type="text" id="location" list="cityList" placeholder="City" autocomplete="off" required>
+              <button type="button" class="btn-gps" data-gps="location">Use GPS</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contact">Contact Number *</label>
+          <input type="tel" id="contact" placeholder="Phone number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="donations">How many times have you donated blood? *</label>
+          <input type="number" id="donations" min="0" max="200" value="0" required>
+        </div>
+        <div class="form-row" id="historyFields" hidden>
+          <div class="form-group">
+            <label for="monthsSinceLast">Months since last donation *</label>
+            <input type="number" id="monthsSinceLast" min="0" max="600">
+          </div>
+          <div class="form-group">
+            <label for="monthsSinceFirst">Months since first donation *</label>
+            <input type="number" id="monthsSinceFirst" min="0" max="600">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="checkbox-group">
+            <input type="checkbox" id="healthStatus" required>
+            <label for="healthStatus">I confirm I am in good health and meet blood donation eligibility criteria (weight ≥45kg, hemoglobin adequate, no recent illness)</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Register as a donor</button>
+        <p class="form-error" id="registerError" role="alert"></p>
+      </form>
+      <div id="registerDone" class="notice" role="status" hidden></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Red Thread</div>
+      <p class="footer-tagline">Donate blood, save lives.</p>
+      <p class="footer-emergency">Medical emergency in India? Call 112.</p>
+      <p class="footer-copy">Student project. Not a medical service.</p>
+    </div>
+  </footer>
+
+  <datalist id="cityList"></datalist>
+  <script src="script.js"></script>
+</body>
+</html>

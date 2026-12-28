@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Thread – Intelligent Blood Donation Finder | When Every Second Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        <span>Red Thread</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="find-blood.html">Find Blood</a>
+        <a href="register.html">Become Donor</a>
+        <a href="about.html">About</a>
+        <a href="donor.html">My Donor Page</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="emergency-banner">
+    <p>Need Blood Urgently?</p>
+    <a href="find-blood.html?urgency=critical" class="btn">Find Blood Now →</a>
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <div class="emergency-badge-pill">Student project with demo donors</div>
+      <h1 class="hero-title">Red Thread – <span>Blood Donation Finder</span></h1>
+      <p class="hero-tagline">Find compatible donors near you, ranked by distance and how likely they are to donate</p>
+      <div class="hero-actions">
+        <a href="find-blood.html" class="btn btn-primary">🔴 Find Blood Now</a>
+        <a href="register.html" class="btn btn-outline">❤️ Become a Donor</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section">
+    <div class="container">
+      <h2 class="section-title">How Red Thread Works</h2>
+      <p style="color: var(--gray-600); margin-bottom: 1rem;">Saving Lives Through Intelligent Donor Matching</p>
+      <div class="how-grid">
+        <div class="how-card">
+          <h3>1. Enter Requirements</h3>
+          <p>Specify blood group, location, and urgency. We look for every compatible group, not just an exact match.</p>
+        </div>
+        <div class="how-card">
+          <h3>2. Smart Matching</h3>
+          <p>Donors who can donate now are ranked by real distance and an ML estimate from their donation history.</p>
+        </div>
+        <div class="how-card">
+          <h3>3. Connect With Consent</h3>
+          <p>Send a request. Phone numbers are shared only after the donor accepts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="usecases-section">
+    <div class="container">
+      <h2 class="section-title">Emergency Use Cases</h2>
+      <p style="color: var(--gray-600); margin-bottom: 1rem;">When immediate blood is required.</p>
+      <div class="usecases-grid">
+        <div class="usecase-card">
+          <h4>Accident</h4>
+          <p>Trauma & emergency surgery</p>
+        </div>
+        <div class="usecase-card">
+          <h4>Surgery</h4>
+          <p>Planned & emergency procedures</p>
+        </div>
+        <div class="usecase-card">
+          <h4>Delivery</h4>
+          <p>Childbirth complications</p>
+        </div>
+        <div class="usecase-card">
+          <h4>Chronic</h4>
+          <p>Thalassemia, cancer treatment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="container">
+      <h2 class="section-title" style="color: white; margin-bottom: 1.5rem;">In the database now</h2>
+      <div class="stats-grid">
+        <div>
+          <div class="stats-number" data-stat="donors">–</div>
+          <div class="stats-label">Donors, including demo profiles</div>
+        </div>
+        <div>
+          <div class="stats-number" data-stat="readyNow">–</div>
+          <div class="stats-label">Can donate now</div>
+        </div>
+        <div>
+          <div class="stats-number" data-stat="requests">–</div>
+          <div class="stats-label">Requests sent</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Red Thread – Blood Donation Finder</div>
+      <p class="footer-tagline">Donate blood, save lives. Connecting donors in critical moments.</p>
+      <p class="footer-emergency">Medical emergency in India? Call 112.</p>
+      <p class="footer-copy">Student project. Not a medical service.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

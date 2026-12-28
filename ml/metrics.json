@@ -1,0 +1,114 @@
+{
+  "rows": 748,
+  "positive_rate": 0.238,
+  "features": [
+    "recency",
+    "frequency",
+    "time"
+  ],
+  "nested_cv": {
+    "roc_auc": {
+      "mean": 0.745,
+      "std": 0.054
+    },
+    "average_precision": {
+      "mean": 0.499,
+      "std": 0.074
+    },
+    "brier": {
+      "mean": 0.155,
+      "std": 0.009
+    },
+    "accuracy": {
+      "mean": 0.778,
+      "std": 0.011
+    }
+  },
+  "nested_cv_majority_baseline": {
+    "roc_auc": {
+      "mean": 0.5,
+      "std": 0.0
+    },
+    "average_precision": {
+      "mean": 0.238,
+      "std": 0.002
+    },
+    "brier": {
+      "mean": 0.181,
+      "std": 0.001
+    },
+    "accuracy": {
+      "mean": 0.762,
+      "std": 0.002
+    }
+  },
+  "nested_cv_folds": [
+    {
+      "model": "knn",
+      "roc_auc": 0.67,
+      "average_precision": 0.381,
+      "brier": 0.171,
+      "accuracy": 0.76
+    },
+    {
+      "model": "logistic_regression",
+      "roc_auc": 0.837,
+      "average_precision": 0.588,
+      "brier": 0.142,
+      "accuracy": 0.772
+    },
+    {
+      "model": "knn",
+      "roc_auc": 0.746,
+      "average_precision": 0.452,
+      "brier": 0.154,
+      "accuracy": 0.785
+    },
+    {
+      "model": "voting_ensemble",
+      "roc_auc": 0.742,
+      "average_precision": 0.555,
+      "brier": 0.152,
+      "accuracy": 0.787
+    },
+    {
+      "model": "knn",
+      "roc_auc": 0.729,
+      "average_precision": 0.517,
+      "brier": 0.157,
+      "accuracy": 0.787
+    }
+  ],
+  "selected_model": "voting_ensemble",
+  "model_comparison_roc_auc": {
+    "majority_baseline": {
+      "mean": 0.5,
+      "std": 0.0
+    },
+    "logistic_regression": {
+      "mean": 0.745,
+      "std": 0.061
+    },
+    "random_forest": {
+      "mean": 0.735,
+      "std": 0.039
+    },
+    "gradient_boosting": {
+      "mean": 0.724,
+      "std": 0.051
+    },
+    "knn": {
+      "mean": 0.745,
+      "std": 0.052
+    },
+    "svm": {
+      "mean": 0.694,
+      "std": 0.065
+    },
+    "voting_ensemble": {
+      "mean": 0.749,
+      "std": 0.051
+    }
+  },
+  "selected_model_with_age_blood_group_city_roc_auc": 0.737
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Red Thread – Intelligent Blood Donation Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        <span>Red Thread</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="find-blood.html">Find Blood</a>
+        <a href="register.html">Become Donor</a>
+        <a href="about.html" class="active">About</a>
+        <a href="donor.html">My Donor Page</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="about-page">
+    <div class="container">
+      <h1 class="section-title">About Red Thread</h1>
+      <p style="color: var(--gray-600); margin-bottom: 1rem;">Saving Lives Through Intelligent Donor Matching — Technology for Life Saving</p>
+
+      <div class="about-content">
+        <h3>The Problem with Current Systems</h3>
+        <p>Traditional blood donation coordination relies heavily on manual processes: phone calls, WhatsApp groups, and word of mouth. During emergencies—accidents, surgeries, childbirth—every minute counts. Delays in finding a suitable donor can be life-threatening.</p>
+
+        <h3>Delay in Emergencies</h3>
+        <p>When someone needs blood urgently, families often spend hours contacting multiple people, hospitals, and blood banks. There is no quick way to know who is available, nearby, and has the right blood group. This delay can cost lives.</p>
+
+        <h3>How matching works</h3>
+        <ul>
+          <li><strong>Blood group:</strong> every compatible red-cell group is searched. An exact match gets a small bonus, so O- donors are kept for people who need them.</li>
+          <li><strong>Able to donate:</strong> donors must be 18 to 65 and past the minimum gap since their last donation (90 days for men, 120 for women).</li>
+          <li><strong>Distance:</strong> the straight-line distance between the two locations. The search covers 100 km normally, 50 km when urgent and 25 km when critical.</li>
+          <li><strong>Likelihood to donate:</strong> a model estimates this from how recently, how often and for how long someone has donated.</li>
+        </ul>
+
+        <h3>How good is the model?</h3>
+        <p>It ranks a returning donor above a non-returning one about 75% of the time (cross-validated ROC AUC of 0.745, where 0.5 is a coin flip). It was trained on 748 donors, so treat it as a hint. That's why distance counts at least as much.</p>
+
+        <h3>What this isn't</h3>
+        <p>Red Thread is a student project with demo donors. It isn't a blood bank, and a hospital must always do its own compatibility tests.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Red Thread</div>
+      <p class="footer-tagline">Donate blood, save lives.</p>
+      <p class="footer-emergency">Medical emergency in India? Call 112.</p>
+      <p class="footer-copy">Student project. Not a medical service.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

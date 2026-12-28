@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Red Thread – Intelligent Blood Donation Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        <span>Red Thread</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="find-blood.html">Find Blood</a>
+        <a href="register.html">Become Donor</a>
+        <a href="about.html">About</a>
+        <a href="donor.html">My Donor Page</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="dashboard-page">
+    <div class="container">
+      <h1 class="section-title">Dashboard</h1>
+      <p style="color: var(--gray-600);">Live counts from the database. Most donors are demo profiles built from a public dataset.</p>
+
+      <div class="dashboard-stats">
+        <div class="dashboard-card"><h4>Donors</h4><div class="value" data-stat="donors">–</div></div>
+        <div class="dashboard-card"><h4>Of which demo profiles</h4><div class="value" data-stat="demoDonors">–</div></div>
+        <div class="dashboard-card"><h4>Can donate now</h4><div class="value" data-stat="readyNow">–</div></div>
+        <div class="dashboard-card"><h4>Requests sent</h4><div class="value" data-stat="requests">–</div></div>
+      </div>
+      <div class="chart-grid">
+        <div class="dashboard-card"><h4>Donors by blood group</h4><div class="bars" id="chartGroup"></div></div>
+        <div class="dashboard-card"><h4>Donors by city</h4><div class="bars" id="chartCity"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Red Thread</div>
+      <p class="footer-tagline">Donate blood, save lives.</p>
+      <p class="footer-emergency">Medical emergency in India? Call 112.</p>
+      <p class="footer-copy">Student project. Not a medical service.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
